@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "power-apps-version-2-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/powerAppsVersion2/PowerAppsVersion2WebPart.js",
+          "manifest": "./src/webparts/powerAppsVersion2/PowerAppsVersion2WebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PowerAppsVersion2WebPartStrings": "lib/webparts/powerAppsVersion2/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

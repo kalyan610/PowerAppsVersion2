@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.14.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "power-apps-version-2",
+    "libraryId": "8599acf9-2c4a-4db8-b2ea-28223b5c8ea0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "PowerAppsVersion2",
+    "solutionShortDescription": "PowerAppsVersion2 description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

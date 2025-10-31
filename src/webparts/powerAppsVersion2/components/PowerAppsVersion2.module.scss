@@ -1,0 +1,145 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.powerAppsVersion2 {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.labelsFonts
+{
+
+  font-size: medium;
+
+  font-family: Cambria;
+}
+.padcss
+{
+
+  padding-top: 10px;
+
+}
+.redcolr
+{
+  border-color: #FF0000;
+  color: #FF0000;
+
+  //  border-color: green;
+  // color: green;
+
+}
+.textAreacss
+{
+
+  width: 370px;
+  height: 45px;
+  
+  font-size: medium;
+
+  font-family: "Cambria";
+
+  font-weight: $ms-font-weight-regular;
+
+}
+
+.Mybutton {
+  // Our button
+  text-decoration: none;
+  height: 38px;
+
+  // Primary Button
+  width: 80px;
+  background-color: $ms-color-themePrimary;
+  border-color: $ms-color-themePrimary;
+  color: $ms-color-white;
+
+  // Basic Button
+  outline: transparent;
+  position: relative;
+  font-family: Cambria;
+  -webkit-font-smoothing: antialiased;
+  font-size: $ms-font-size-m;
+  font-weight: $ms-font-weight-regular;
+  border-width: 0;
+  text-align: center;
+  cursor: pointer;
+  display: inline-block;
+  padding: 0 16px;
+
+  .label {
+    font-weight: $ms-font-weight-semibold;
+    font-size: medium;
+    height: 32px;
+    line-height: 32px;
+    margin: 0 4px;
+    vertical-align: top;
+    display: inline-block;
+  }
+
+ 
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+
+.boxsize
+{
+
+ 
+  width: 40%;
+
+  height:25px;
+
+  font-size: medium;
+
+  font-family: "Cambria";
+
+  font-weight: $ms-font-weight-regular;
+
+}
+
+.myPepboxsize {
+  width: 40%;              /* keep your preferred width */
+  min-width: 250px;        /* optional safety for smaller screens */
+  max-width: 100%;         /* ensure it doesn’t overflow */
+
+  height: auto;            /* let PeoplePicker expand naturally */
+  min-height: 36px;        /* ensures proper clickable space */
+
+  font-size: medium;
+  font-family: "Cambria";
+  font-weight: 400;        /* replace SCSS variable with actual value */
+
+  box-sizing: border-box;  /* keeps consistent sizing */
+  display: block;          /* makes width/height work predictably */
+
+  /* optional cosmetic tweak */
+  margin-bottom: 10px;     /* small spacing between controls */
+}
+
+
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link); // note: CSS Custom Properties support is limited to modern browsers only
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered); // note: CSS Custom Properties support is limited to modern browsers only
+    }
+  }
+}
